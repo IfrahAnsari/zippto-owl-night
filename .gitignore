@@ -1,0 +1,11 @@
+# Compiled Python bytecode
+__pycache__/
+*.py[cod]
+
+# Generated SQLite database (>100 MB; rebuilt automatically by src/clean_data.py or app.py)
+zippto.db
+
+# Environment / OS
+.venv/
+.env
+.DS_Store
